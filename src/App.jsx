@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import ErrorBoundary from './components/ErrorBoundary'
 import Security from './components/Security'
 import Navbar from './components/Navbar'
@@ -21,6 +22,7 @@ function App() {
           setMobileMenuOpen={setMobileMenuOpen}
         />
         <SinglePage />
+        <Analytics />
       </div>
     </ErrorBoundary>
   )
